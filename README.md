@@ -112,4 +112,5 @@ Business Insights
 This project demonstrates how machine learning and data analytics can be used to predict customer churn and generate valuable business insights in the telecom sector. The platform combines data visualization, automated machine learning, and interactive dashboards to create a complete end-to-end analytics solution.
 
 THANKYOU!
-Narain Karthigeyan
+
+--Narain Karthigeyan
